@@ -10,6 +10,14 @@
 * Commits should be rebased into the latest branch's HEAD.
 * Additionally, we recommend the following Best Practices: https://docs.releng.linuxfoundation.org/en/latest/best-practices.html
 
+#### Linux kernel code contributions:
+
+Each contribution that introduces new or changes existing Linux kernel code must follow:
+* Linux kernel patch submission guide: https://www.kernel.org/doc/html/latest/process/submitting-patches.html
+* Linux kernel coding style: https://www.kernel.org/doc/html/latest/process/coding-style.html
+
+Linux kernel provides the Perl based checkpatch tool which can help you with ensuring that the coding style is followed: https://www.kernel.org/doc/html/latest/dev-tools/checkpatch.html
+
 # Guidelines for Committers/PTL:
 
 * When performing code reviews, committers should check the following items:
